@@ -75,6 +75,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "Atom Soluciones IT",
+              legalName: "SEGURA JOAQUIN",
               url: siteUrl.toString(),
               logo: `${siteUrl.toString()}/favicon.ico`,
               description:

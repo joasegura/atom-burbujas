@@ -170,6 +170,10 @@ export function Footer() {
         <div className="border-t border-border/30 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-secondary-foreground/60">
             © 2025 Atom Soluciones IT. Todos los derechos reservados.
+            <br />
+            Razón social: SEGURA JOAQUIN · CUIT 20-40996845-8
+            <br />
+            Domicilio: Colon 827, Paso de los Libres, Corrientes
           </p>
           <div className="flex gap-6">
             <Link

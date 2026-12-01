@@ -27,6 +27,10 @@ export default function PrivacidadLayout({ children }: { children: React.ReactNo
         <div className="mx-auto flex max-w-3xl flex-col gap-3 px-6 py-8 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-secondary-foreground/50">
             © 2025 Atom Soluciones IT. Todos los derechos reservados.
+            <br />
+            Razón social: SEGURA JOAQUIN · CUIT 20-40996845-8
+            <br />
+            Domicilio: Colon 827, Paso de los Libres, Corrientes
           </p>
           <Link
             href="/privacidad"
