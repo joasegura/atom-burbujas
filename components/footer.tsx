@@ -151,16 +151,16 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+5491126678238"
+                  href="tel:+5493772620668"
                   className="flex items-center gap-2 text-sm text-secondary-foreground/70 hover:text-primary transition-colors"
                 >
                   <Phone className="h-4 w-4 text-primary" />
-                  +54 9 11 2667-8238
+                  +54 9 3772 62-0668
                 </a>
               </li>
               <li className="flex items-center gap-2 text-sm text-secondary-foreground/70">
-                <MapPin className="h-4 w-4 text-primary" />
-                Argentina
+                <MapPin className="h-4 w-4 shrink-0 text-primary" />
+                Rivadavia 642, Paso de los Libres, Corrientes
               </li>
             </ul>
           </div>
@@ -171,9 +171,11 @@ export function Footer() {
           <p className="text-sm text-secondary-foreground/60">
             © 2025 Atom Soluciones IT. Todos los derechos reservados.
             <br />
-            Razón social: SEGURA JOAQUIN · CUIT 20-40996845-8
+            Titular: NIVEYRO JULIAN GABRIEL · CUIT 20-41613906-8 · Monotributo
             <br />
-            Domicilio: Colon 827, Paso de los Libres, Corrientes
+            Domicilio: Rivadavia 642, Paso de los Libres (CP 3230), Corrientes, Argentina
+            <br />
+            Teléfono: +54 9 3772 62-0668
           </p>
           <div className="flex gap-6">
             <Link

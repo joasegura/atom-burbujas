@@ -75,7 +75,10 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "Atom Soluciones IT",
-              legalName: "SEGURA JOAQUIN",
+              legalName: "NIVEYRO JULIAN GABRIEL",
+              taxID: "20-41613906-8",
+              telephone: "+54 9 3772 62-0668",
+              email: "info@atomsolucionesit.com.ar",
               url: siteUrl.toString(),
               logo: `${siteUrl.toString()}/favicon.ico`,
               description:
@@ -83,6 +86,10 @@ export default function RootLayout({
               sameAs: [],
               address: {
                 "@type": "PostalAddress",
+                streetAddress: "Rivadavia 642",
+                addressLocality: "Paso de los Libres",
+                addressRegion: "Corrientes",
+                postalCode: "3230",
                 addressCountry: "AR",
               },
             }),

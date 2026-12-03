@@ -28,9 +28,11 @@ export default function PrivacidadLayout({ children }: { children: React.ReactNo
           <p className="text-sm text-secondary-foreground/50">
             © 2025 Atom Soluciones IT. Todos los derechos reservados.
             <br />
-            Razón social: SEGURA JOAQUIN · CUIT 20-40996845-8
+            Titular: NIVEYRO JULIAN GABRIEL · CUIT 20-41613906-8 · Monotributo
             <br />
-            Domicilio: Colon 827, Paso de los Libres, Corrientes
+            Domicilio: Rivadavia 642, Paso de los Libres (CP 3230), Corrientes, Argentina
+            <br />
+            Teléfono: +54 9 3772 62-0668
           </p>
           <Link
             href="/privacidad"
